@@ -9,6 +9,6 @@ class Solution:
         for i in range(4):
             ans+=str(min(int(num1[i]),int(num2[i]),int(num3[i])))
         print(ans)
-        return int("".join(map(str, ans)))
+        return int(ans)
 
     
