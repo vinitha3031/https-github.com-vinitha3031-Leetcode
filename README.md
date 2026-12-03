@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [2845-count-of-interesting-subarrays](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
+| [2845-count-of-interesting-subarrays](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [2845-count-of-interesting-subarrays](https://github.com/vinitha3031/https-github.com-vinitha3031-Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 ## Graph
 |  |
 | ------- |
